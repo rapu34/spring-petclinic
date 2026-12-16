@@ -71,7 +71,7 @@ public class PetClinicConcurrencyTests {
 					map.add("type", "cat");
 
 					ResponseEntity<String> response = restClient.post()
-						.uri("/owners/" + ownerId + "/pets/new")
+						.uri("/owners/" + ownerId + "/pets/new?lang=en")
 						.contentType(MediaType.APPLICATION_FORM_URLENCODED)
 						.body(map)
 						.exchange((req, res) -> ResponseEntity.status(res.getStatusCode())
